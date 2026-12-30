@@ -243,8 +243,8 @@ export function Mundo({ neon, pis }) {
       </Local>
       <Local x={400} color="#4f7f8c" cartel="Music Store" cartelColor="#101416" toldo={['#e58aa0', '#f4ead2']}>
         <g transform="translate(92 398)"><circle r="44" fill="#101416" stroke="#4d5a5e" strokeWidth="4" /><circle r="31" fill="none" stroke="#4d5a5e" strokeWidth="2" /><circle r="15" fill="#e58aa0" /><circle r="3" fill={T} /></g>
-        <g transform="translate(92 486)"><path d="M-40-22a40 40 0 0 0 80 0z" fill="#2f8f7f" /><path d="M-30-22a30 30 0 0 0 60 0z" fill="#c9382f" strokeWidth="3" /><path d="M-13-13v6M0-9v6M13-13v6" strokeWidth="4" /></g>
-        <text x="94" y="526" className="escaparate" stroke="none">HARRY STYLES</text>
+        <g transform="translate(94 480)"><circle r="27" fill="#e07b2e" /><path d="M-27 0h54M0-27v54M-19-19q15 19 0 38M19-19q-15 19 0 38" fill="none" strokeWidth="3.5" /></g>
+        <text x="94" y="526" className="escaparate" stroke="none">ZAC EFRON</text>
         <g transform="translate(216 -14)">
           <path d="M-28 372l-44 22 12 40 22-8v52h76v-52l22 8 12-40-44-22q-28 20-56 0z" fill="#c9382f" />
           <path d="M-38 484h76l8 66h-34l-12-40-12 40h-34z" fill="#f4ead2" /><path d="M-24 488v58M24 488v58" stroke="#c9382f" />
