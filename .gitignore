@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+# Fotos originales y canción completa: solo en este ordenador
+src/disenos/originales
+src/musica/original

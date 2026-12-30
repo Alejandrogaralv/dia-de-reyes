@@ -1,0 +1,3 @@
+Los diseños que salen en el juego son los PNG de esta carpeta: solo el trazo, con fondo transparente.
+Están sacados de las fotos de "originales", que se guardan ahí y no se publican.
+Para cambiar un diseño, sustituye su PNG. El juego coge todo lo que haya aquí (no en subcarpetas).
