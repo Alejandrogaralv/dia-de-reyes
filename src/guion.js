@@ -42,7 +42,7 @@ export const guion = {
   fans: {
     fondo: 'calle', camara: 590, llega: true, musica: 'tienda',
     lineas: [
-      { texto: 'Una tienda de Harry Styles. Y en el escaparate, el pijama de High School Musical.' },
+      { texto: 'Una tienda de música, con cosas de Harry Styles y el pijama de High School Musical.' },
       { texto: 'Y de fondo suena High School Musical. Xana mueve el rabo.' },
     ],
     opciones: [{ texto: 'Entro. Lo necesito', ir: 'fansNo' }, { texto: 'Sigo, pero me duele', ir: 'fansSigue' }],

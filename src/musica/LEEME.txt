@@ -1,4 +1,4 @@
-El audio de esta carpeta (mp3 o m4a) suena flojito en la tienda de Harry Styles.
+El audio de esta carpeta (mp3 o m4a) suena flojito en la tienda de música.
 Es un trozo de 40 segundos, del 0:48 al 1:28 de la canción completa, que está en "original" y no se publica.
 Pon solo uno y corto: la canción entera ocupa demasiada memoria en el móvil.
 El resto de la música son villancicos en 8 bits que genera el propio juego (src/sonido.js).

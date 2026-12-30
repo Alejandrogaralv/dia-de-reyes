@@ -241,9 +241,10 @@ export function Mundo({ neon, pis }) {
         {['#2f8f7f', '#f2b632', '#c9382f', '#2f6f8f'].map((c, i) => <g key={c}><rect x={46 + i * 50} y="450" width="40" height="54" fill={c} /><path d={`M${54 + i * 50} 464h24M${54 + i * 50} 474h16`} stroke="#f4ead2" strokeWidth="4" /></g>)}
         <g transform="translate(296 400)"><path d="M0 0v34" strokeWidth="6" /><circle r="24" fill="#e58aa0" /><path d="M0 0c4-8 14-2 10 8-6 12-24 6-22-8C-8-18 14-20 20-6" fill="none" stroke="#f4ead2" /></g>
       </Local>
-      <Local x={400} color="#4f7f8c" cartel="Harry Styles" cartelColor="#101416" toldo={['#e58aa0', '#f4ead2']}>
+      <Local x={400} color="#4f7f8c" cartel="Music Store" cartelColor="#101416" toldo={['#e58aa0', '#f4ead2']}>
         <g transform="translate(92 398)"><circle r="44" fill="#101416" stroke="#4d5a5e" strokeWidth="4" /><circle r="31" fill="none" stroke="#4d5a5e" strokeWidth="2" /><circle r="15" fill="#e58aa0" /><circle r="3" fill={T} /></g>
         <g transform="translate(92 486)"><path d="M-40-22a40 40 0 0 0 80 0z" fill="#2f8f7f" /><path d="M-30-22a30 30 0 0 0 60 0z" fill="#c9382f" strokeWidth="3" /><path d="M-13-13v6M0-9v6M13-13v6" strokeWidth="4" /></g>
+        <text x="94" y="526" className="escaparate" stroke="none">HARRY STYLES</text>
         <g transform="translate(216 -14)">
           <path d="M-28 372l-44 22 12 40 22-8v52h76v-52l22 8 12-40-44-22q-28 20-56 0z" fill="#c9382f" />
           <path d="M-38 484h76l8 66h-34l-12-40-12 40h-34z" fill="#f4ead2" /><path d="M-24 488v58M24 488v58" stroke="#c9382f" />
