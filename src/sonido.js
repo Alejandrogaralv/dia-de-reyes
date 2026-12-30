@@ -2,11 +2,23 @@
 let ctx = null
 let mudo = false
 let zumbido = null
+let caducado = false // el audio se cortó al salir de la app
 
 export function activar() {
   const AC = window.AudioContext || window.webkitAudioContext
   if (!AC) return
-  if (!ctx) ctx = new AC()
+  if (ctx && caducado) {
+    zumbar(false)
+    pararMusica()
+    ctx.close().catch(() => {})
+    ctx = null
+  }
+  if (!ctx) {
+    caducado = false
+    const nuevo = (ctx = new AC())
+    // Llamadas, Siri...: iOS lo interrumpe sin ocultar la página.
+    nuevo.onstatechange = () => { if (ctx === nuevo && nuevo.state === 'interrupted') caducado = true }
+  }
   if (ctx.state !== 'running') ctx.resume()
   if (quiereMusica && !sonando) empezarMusica()
 }
@@ -66,6 +78,7 @@ const VOLUMEN_VILLANCICOS = 0.2
 let quiereMusica = null
 let sonando = null
 let cancion = null
+let compas = 0 // por dónde van los villancicos, para seguir ahí
 
 export function musica(cual) {
   if (cual === quiereMusica) return
@@ -153,7 +166,7 @@ function villancicos(salida) {
     for (const [semi, dur] of notas) { pasos[i].nota = [semi, dur]; i += dur }
     return pasos
   })
-  let n = 0, cuando = ctx.currentTime + 0.15
+  let n = compas * 8, cuando = ctx.currentTime + 0.15
   const programar = () => {
     if (cuando < ctx.currentTime) cuando = ctx.currentTime + 0.05
     while (cuando < ctx.currentTime + 0.6) {
@@ -163,6 +176,7 @@ function villancicos(salida) {
       if (k % 2 === 0) tono(acorde[k % 4 ? 2 : 0] - 24, cuando, P * 1.6, 'triangle', 0.16)
       golpecito(cuando, k % 4 === 2 ? 0.05 : 0.015)
       n++; cuando += P
+      compas = (n % rejilla.length) >> 3
     }
   }
   programar()
@@ -182,5 +196,16 @@ export function pis() {
   f.connect(q).connect(g).connect(ctx.destination); f.start(t)
 }
 
-// Al bloquear el móvil o cambiar de app, silencio.
-document.addEventListener('visibilitychange', () => { if (ctx) document.hidden ? ctx.suspend() : ctx.resume() })
+// Al bloquear el móvil o cambiar de app, silencio. Al volver se intenta seguir donde estaba,
+// pero iOS suele dejar inservible el audio anterior: con el primer toque se crea uno nuevo (ver activar).
+document.addEventListener('visibilitychange', () => {
+  if (!ctx) return
+  if (document.hidden) {
+    caducado = true
+    zumbar(false)
+    pararMusica()
+    ctx.suspend().catch(() => {})
+  } else {
+    ctx.resume().then(empezarMusica).catch(() => {})
+  }
+})

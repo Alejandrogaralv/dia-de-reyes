@@ -29,7 +29,6 @@ button:focus-visible { outline: 3px solid var(--oro); outline-offset: 3px; }
 .titulo { height: 100%; display: flex; flex-direction: column; justify-content: flex-end; gap: 18px; padding: var(--arriba) 26px calc(var(--abajo) + 14px); color: var(--tinta); background: repeating-conic-gradient(from 0deg at 50% 30%, #f2b632 0 10deg, #f6c75c 0 20deg); }
 .titulo h1 { font-size: clamp(76px, 25vw, 112px); line-height: .82; }
 .titulo p { font-size: 21px; max-width: 20em; }
-.titulo small { text-align: center; opacity: .8; font-size: 16px; }
 .zapato-titulo { position: absolute; width: min(78%, 40dvh); left: 50%; translate: -50%; top: 13%; overflow: visible; }
 .sobre { animation: flotar 2.6s ease-in-out infinite; }
 

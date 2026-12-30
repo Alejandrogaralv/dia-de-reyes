@@ -49,7 +49,6 @@ export default function App() {
           <h1>Día<br />de Reyes</h1>
           <p>Una historia corta en la que {regalo.para} busca su regalo y acaba donde no se lo espera.</p>
           <button className="boton" onClick={() => { sonido.campanilla(); setEscena('salon') }}>Empezar</button>
-          <small>Mejor con sonido</small>
         </div>
       )}
       {enCalle && <Calle neon={nodo.neon} camara={nodo.camara} pis={nodo.pis} />}
