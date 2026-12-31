@@ -242,7 +242,8 @@ export function Mundo({ neon, pis }) {
         <g transform="translate(296 400)"><path d="M0 0v34" strokeWidth="6" /><circle r="24" fill="#e58aa0" /><path d="M0 0c4-8 14-2 10 8-6 12-24 6-22-8C-8-18 14-20 20-6" fill="none" stroke="#f4ead2" /></g>
       </Local>
       <Local x={400} color="#4f7f8c" cartel="Music Store" cartelColor="#101416" toldo={['#e58aa0', '#f4ead2']}>
-        <g transform="translate(92 398)"><circle r="44" fill="#101416" stroke="#4d5a5e" strokeWidth="4" /><circle r="31" fill="none" stroke="#4d5a5e" strokeWidth="2" /><circle r="15" fill="#e58aa0" /><circle r="3" fill={T} /></g>
+        <text x="94" y="443" className="escaparate" stroke="none">NIÑA POLACA</text>
+        <g transform="translate(94 388) scale(.84)"><circle r="44" fill="#101416" stroke="#4d5a5e" strokeWidth="4" /><circle r="31" fill="none" stroke="#4d5a5e" strokeWidth="2" /><circle r="15" fill="#e58aa0" /><circle r="3" fill={T} /></g>
         <g transform="translate(94 480)"><circle r="27" fill="#e07b2e" /><path d="M-27 0h54M0-27v54M-19-19q15 19 0 38M19-19q-15 19 0 38" fill="none" strokeWidth="3.5" /></g>
         <text x="94" y="526" className="escaparate" stroke="none">ZAC EFRON</text>
         <g transform="translate(216 -14)">

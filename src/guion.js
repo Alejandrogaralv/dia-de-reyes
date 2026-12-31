@@ -49,12 +49,12 @@ export const guion = {
   },
   fansNo: {
     fondo: 'calle', camara: 590, musica: 'tienda',
-    lineas: [{ texto: 'No, que el pijama de High School Musical ya lo tienes.' }, { texto: 'Con ese es suficiente. Zac Efron lo entenderá.' }],
+    lineas: [{ texto: 'No, que el pijama de High School Musical ya lo tienes.' }, { texto: 'Con ese es suficiente.' }, { texto: 'Oye, a Xana le gusta Niña Polaca. Habrá que escucharlos más...' }],
     ir: 'camellos',
   },
   fansSigue: {
     fondo: 'calle', camara: 590, musica: 'tienda',
-    lineas: [{ texto: 'Qué fuerza de voluntad. Total, el pijama ya lo tienes.' }],
+    lineas: [{ texto: 'Qué fuerza de voluntad. Total, el pijama ya lo tienes.' }, { texto: 'Anda, un disco de Niña Polaca... Interesante...' }],
     ir: 'camellos',
   },
   camellos: {
