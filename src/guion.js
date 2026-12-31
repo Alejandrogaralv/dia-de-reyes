@@ -7,7 +7,7 @@ export const NOMBRES = { melchor: 'Melchor', gaspar: 'Gaspar', baltasar: 'Baltas
 export const salon = {
   inicio: '6 de enero, por la mañana. Han venido los Reyes. Echa un vistazo a ver qué han dejado.',
   pistas: {
-    copas: 'Las tres copas, vacías. Del roscón queda un trozo. El del haba, claro.',
+    copas: 'Las tres copas, vacías. Del roscón queda un trozo. El de la faba, claro.',
     cubo: 'El agua de los camellos, ni gota. Y hay huellas que van hacia la puerta.',
     regalos: 'Regalos para todo el mundo. Miras las etiquetas dos veces: ninguna es tuya.',
     xana: 'Xana, tumbada encima de las huellas. Tres camellos en casa y ni un ladrido.',
@@ -218,7 +218,7 @@ export const guion = {
 
 // Catálogo de tatuajes que nadie debería hacerse.
 export const catalogo = [
-  { dibujo: 'roscon', titulo: 'Roscón lumbar', texto: 'Incluye haba. La paga quien la encuentre.', no: 'No te dejo. Te lo digo por tu bien.' },
+  { dibujo: 'roscon', titulo: 'Roscón lumbar', texto: 'Incluye faba. La paga quien la encuentre.', no: 'No te dejo. Te lo digo por tu bien.' },
   { dibujo: 'qr', titulo: 'QR del wifi', texto: 'Muy práctico si vienen visitas.', no: '¿Y cuando cambies de compañía, qué?' },
   { dibujo: 'camello', titulo: 'Camello tribal', texto: 'Lo más pedido de 2003.', no: 'El modelo cobra derechos de imagen. Siguiente.' },
   { dibujo: 'retrato', titulo: `Retrato de ${departe}`, texto: 'Espalda completa, a tamaño real.', no: 'Qué detalle. Pero no.' },
